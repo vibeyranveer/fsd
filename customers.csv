@@ -1,0 +1,81 @@
+customer_id,customer_name,city,joined_year
+1,Customer_001,Solapur,2026
+2,Customer_002,Kolhapur,2025
+3,Customer_003,Nashik,2024
+4,Customer_004,Mumbai,2026
+5,Customer_005,Mumbai,2025
+6,Customer_006,Chhatrapati Sambhajinagar,2026
+7,Customer_007,Solapur,2024
+8,Customer_008,Kolhapur,2024
+9,Customer_009,Pune,2026
+10,Customer_010,Solapur,2026
+11,Customer_011,Nashik,2025
+12,Customer_012,Chhatrapati Sambhajinagar,2026
+13,Customer_013,Kolhapur,2026
+14,Customer_014,Kolhapur,2025
+15,Customer_015,Kolhapur,2026
+16,Customer_016,Kolhapur,2024
+17,Customer_017,Nashik,2024
+18,Customer_018,Solapur,2026
+19,Customer_019,Chhatrapati Sambhajinagar,2025
+20,Customer_020,Mumbai,2024
+21,Customer_021,Nashik,2026
+22,Customer_022,Mumbai,2024
+23,Customer_023,Pune,2026
+24,Customer_024,Chhatrapati Sambhajinagar,2024
+25,Customer_025,Kolhapur,2026
+26,Customer_026,Nashik,2026
+27,Customer_027,Mumbai,2026
+28,Customer_028,Kolhapur,2025
+29,Customer_029,Nashik,2025
+30,Customer_030,Mumbai,2026
+31,Customer_031,Mumbai,2024
+32,Customer_032,Pune,2026
+33,Customer_033,Solapur,2025
+34,Customer_034,Nashik,2025
+35,Customer_035,Chhatrapati Sambhajinagar,2025
+36,Customer_036,Solapur,2025
+37,Customer_037,Chhatrapati Sambhajinagar,2024
+38,Customer_038,Kolhapur,2024
+39,Customer_039,Pune,2024
+40,Customer_040,Nashik,2024
+41,Customer_041,Solapur,2025
+42,Customer_042,Kolhapur,2026
+43,Customer_043,Kolhapur,2025
+44,Customer_044,Mumbai,2025
+45,Customer_045,Solapur,2026
+46,Customer_046,Chhatrapati Sambhajinagar,2025
+47,Customer_047,Mumbai,2024
+48,Customer_048,Chhatrapati Sambhajinagar,2026
+49,Customer_049,Kolhapur,2025
+50,Customer_050,Kolhapur,2025
+51,Customer_051,Kolhapur,2025
+52,Customer_052,Pune,2025
+53,Customer_053,Mumbai,2024
+54,Customer_054,Mumbai,2025
+55,Customer_055,Mumbai,2026
+56,Customer_056,Solapur,2024
+57,Customer_057,Nashik,2025
+58,Customer_058,Solapur,2024
+59,Customer_059,Kolhapur,2025
+60,Customer_060,Kolhapur,2025
+61,Customer_061,Chhatrapati Sambhajinagar,2026
+62,Customer_062,Kolhapur,2024
+63,Customer_063,Mumbai,2024
+64,Customer_064,Chhatrapati Sambhajinagar,2025
+65,Customer_065,Mumbai,2026
+66,Customer_066,Pune,2026
+67,Customer_067,Chhatrapati Sambhajinagar,2024
+68,Customer_068,Mumbai,2024
+69,Customer_069,Solapur,2026
+70,Customer_070,Mumbai,2024
+71,Customer_071,Kolhapur,2026
+72,Customer_072,Pune,2024
+73,Customer_073,Mumbai,2026
+74,Customer_074,Solapur,2024
+75,Customer_075,Kolhapur,2025
+76,Customer_076,Mumbai,2025
+77,Customer_077,Pune,2024
+78,Customer_078,Pune,2025
+79,Customer_079,Nashik,2025
+80,Customer_080,Kolhapur,2026

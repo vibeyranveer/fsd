@@ -1,0 +1,101 @@
+provider_id,provider_name,city,category_id,experience_years,hourly_rate
+1,Provider_001,Chhatrapati Sambhajinagar,7,10,1502
+2,Provider_002,Nashik,2,11,452
+3,Provider_003,Mumbai,3,2,1548
+4,Provider_004,Mumbai,8,11,954
+5,Provider_005,Mumbai,8,1,211
+6,Provider_006,Kolhapur,5,6,1940
+7,Provider_007,Pune,4,6,498
+8,Provider_008,Pune,3,4,1273
+9,Provider_009,Mumbai,5,0,526
+10,Provider_010,Solapur,5,10,1880
+11,Provider_011,Solapur,3,4,1529
+12,Provider_012,Solapur,1,8,1648
+13,Provider_013,Kolhapur,2,5,978
+14,Provider_014,Kolhapur,8,4,1041
+15,Provider_015,Kolhapur,4,11,1342
+16,Provider_016,Mumbai,4,1,1613
+17,Provider_017,Kolhapur,4,9,1725
+18,Provider_018,Solapur,7,9,232
+19,Provider_019,Chhatrapati Sambhajinagar,1,4,1395
+20,Provider_020,Nashik,1,3,396
+21,Provider_021,Chhatrapati Sambhajinagar,3,0,718
+22,Provider_022,Solapur,4,12,1693
+23,Provider_023,Mumbai,6,12,651
+24,Provider_024,Kolhapur,4,3,1635
+25,Provider_025,Mumbai,4,0,1033
+26,Provider_026,Mumbai,8,1,618
+27,Provider_027,Solapur,2,0,801
+28,Provider_028,Mumbai,5,10,1155
+29,Provider_029,Pune,5,11,1578
+30,Provider_030,Pune,4,1,1291
+31,Provider_031,Kolhapur,7,9,1880
+32,Provider_032,Nashik,3,2,1762
+33,Provider_033,Nashik,8,4,1556
+34,Provider_034,Mumbai,3,7,1286
+35,Provider_035,Chhatrapati Sambhajinagar,5,9,722
+36,Provider_036,Solapur,5,11,943
+37,Provider_037,Mumbai,7,0,414
+38,Provider_038,Solapur,4,2,873
+39,Provider_039,Mumbai,3,3,1868
+40,Provider_040,Chhatrapati Sambhajinagar,1,4,967
+41,Provider_041,Mumbai,3,12,404
+42,Provider_042,Chhatrapati Sambhajinagar,7,10,1374
+43,Provider_043,Mumbai,1,4,1933
+44,Provider_044,Kolhapur,8,12,1762
+45,Provider_045,Mumbai,5,6,693
+46,Provider_046,Pune,2,6,1017
+47,Provider_047,Kolhapur,3,5,1156
+48,Provider_048,Chhatrapati Sambhajinagar,5,1,646
+49,Provider_049,Pune,3,12,683
+50,Provider_050,Kolhapur,1,0,626
+51,Provider_051,Pune,6,2,1991
+52,Provider_052,Kolhapur,6,2,1543
+53,Provider_053,Kolhapur,1,3,1714
+54,Provider_054,Mumbai,3,1,1670
+55,Provider_055,Kolhapur,2,0,1927
+56,Provider_056,Pune,6,8,389
+57,Provider_057,Solapur,6,12,1787
+58,Provider_058,Solapur,6,1,319
+59,Provider_059,Mumbai,8,3,1056
+60,Provider_060,Chhatrapati Sambhajinagar,7,6,1270
+61,Provider_061,Solapur,3,12,844
+62,Provider_062,Mumbai,1,9,463
+63,Provider_063,Kolhapur,5,9,546
+64,Provider_064,Pune,8,7,1685
+65,Provider_065,Kolhapur,8,5,774
+66,Provider_066,Pune,2,2,758
+67,Provider_067,Kolhapur,2,11,1862
+68,Provider_068,Nashik,1,10,459
+69,Provider_069,Nashik,2,0,1848
+70,Provider_070,Pune,5,9,1858
+71,Provider_071,Mumbai,5,1,1278
+72,Provider_072,Chhatrapati Sambhajinagar,3,9,498
+73,Provider_073,Solapur,3,10,480
+74,Provider_074,Kolhapur,7,1,712
+75,Provider_075,Mumbai,4,5,1239
+76,Provider_076,Kolhapur,7,1,476
+77,Provider_077,Nashik,8,7,1020
+78,Provider_078,Mumbai,3,12,407
+79,Provider_079,Pune,2,1,1173
+80,Provider_080,Nashik,8,5,238
+81,Provider_081,Solapur,6,12,1476
+82,Provider_082,Nashik,3,3,299
+83,Provider_083,Solapur,5,1,550
+84,Provider_084,Nashik,5,6,514
+85,Provider_085,Nashik,8,6,1696
+86,Provider_086,Solapur,3,8,296
+87,Provider_087,Kolhapur,8,4,973
+88,Provider_088,Mumbai,8,12,1264
+89,Provider_089,Kolhapur,2,6,1129
+90,Provider_090,Solapur,2,3,1425
+91,Provider_091,Pune,5,12,1646
+92,Provider_092,Mumbai,1,12,908
+93,Provider_093,Pune,3,6,1691
+94,Provider_094,Pune,4,0,772
+95,Provider_095,Nashik,8,7,1972
+96,Provider_096,Solapur,8,7,1108
+97,Provider_097,Kolhapur,2,1,1525
+98,Provider_098,Solapur,8,8,1775
+99,Provider_099,Pune,1,10,1627
+100,Provider_100,Nashik,6,1,1732

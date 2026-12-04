@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BidBox | Compare competitive bids from verified local providers</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<script>/* JS: apply saved or system theme before first paint to avoid a flash */(function(){try{var t=localStorage.getItem("bidbox-theme")||(matchMedia("(prefers-color-scheme:dark)").matches?"dark":"light");document.documentElement.dataset.theme=t}catch(e){}})()</script>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="nav">
+  <a class="logo" href="#top"><span class="mark">B</span>BidBox</a>
+  <nav aria-label="Main">
+    <a href="#market">Marketplace</a><a href="#insights">Insights</a><a href="#providers">Providers</a><a class="btn small" href="#bid">Place a bid</a><button class="theme" id="theme" type="button" aria-pressed="false" aria-label="Switch colour theme"><span class="ic" aria-hidden="true">☾</span><span id="theme-label">Dark</span></button>
+  </nav>
+</header>
+
+<main id="top">
+<section class="hero">
+  <div class="hero-copy">
+    <p class="kicker">Service marketplace for Maharashtra</p>
+    <h1>Post a requirement. Compare bids. Hire with confidence.</h1>
+    <p class="lead">BidBox lets customers publish a job and receive competing offers from local providers. Every number on this page is calculated live from the marketplace records.</p>
+    <div class="hero-actions"><a class="btn" href="#market">Browse open requirements</a><a class="btn ghost" href="#insights">View market insights</a></div>
+  </div>
+  <aside class="board" aria-label="Most contested open requirements">
+    <div class="board-head"><span class="pulse"></span>Most contested open requirements</div>
+    <ul id="board"></ul>
+  </aside>
+</section>
+
+<section class="strip"><dl class="kpis" id="kpis"></dl></section>
+
+<section id="market" class="section">
+  <div class="section-head"><div><h2>Marketplace</h2><p>Search every requirement, then open one to compare its bids.</p></div><p id="market-count" class="count" aria-live="polite"></p></div>
+  <div class="filters">
+    <input id="q" type="search" placeholder="Search by city, category, ID or status" aria-label="Search requirements">
+    <select id="f-cat" aria-label="Category"></select>
+    <select id="f-city" aria-label="City"></select>
+    <select id="f-status" aria-label="Status"></select>
+    <select id="f-sort" aria-label="Sort order">
+      <option value="new">Newest first</option><option value="hi">Budget: high to low</option><option value="lo">Budget: low to high</option><option value="bids">Most bids</option>
+    </select>
+    <button class="btn ghost" id="reset" type="button">Clear filters</button>
+  </div>
+  <div class="table" id="reqs" role="table" aria-label="Requirements"></div>
+  <button class="btn ghost more" id="more" type="button">Show more requirements</button>
+</section>
+
+<section id="insights" class="section tint">
+  <div class="section-head"><div><h2>Market insights</h2><p>Requirement and bid charts follow the marketplace filters. Missing numeric values are filled with the column median.</p></div><p id="ins-count" class="count"></p></div>
+  <div class="grid3">
+    <article class="panel wide"><h3>Requirements by category</h3><div id="ch-cat"></div></article>
+    <article class="panel"><h3>Bid outcomes</h3><div id="ch-bid"></div></article>
+    <article class="panel"><h3>Average budget by category</h3><div id="ch-budget"></div></article>
+    <article class="panel"><h3>Requirements by city</h3><div id="ch-city"></div></article>
+    <article class="panel"><h3>Review ratings</h3><div id="ch-rate"></div></article>
+  </div>
+</section>
+
+<section id="providers" class="section">
+  <div class="section-head"><div><h2>Top-rated providers</h2><p>Ranked by average customer rating.</p></div>
+    <div class="pfilters"><input id="p-q" type="search" placeholder="Search provider or city" aria-label="Search providers"><select id="p-cat" aria-label="Provider category"></select></div></div>
+  <div class="cards" id="prov"></div>
+</section>
+
+<section id="bid" class="section tint">
+  <div class="section-head"><div><h2>Place a bid</h2><p>Choose an open requirement and submit your offer. New bids are saved as Pending.</p></div></div>
+  <form id="form" class="form" novalidate>
+    <label>Open requirement<select id="b-req" required></select></label>
+    <label>Provider<select id="b-prov" required></select></label>
+    <label>Your offer (₹)<input id="b-amt" type="number" min="1" step="1" required></label>
+    <label>Delivery time (days)<input id="b-days" type="number" min="1" max="365" step="1" required></label>
+    <button class="btn" type="submit">Submit bid</button>
+    <p id="hint" class="hint"></p>
+    <p id="msg" role="status" aria-live="polite"></p>
+  </form>
+</section>
+</main>
+
+<dialog id="dlg" aria-labelledby="dlg-title">
+  <div class="dlg-head"><h3 id="dlg-title"></h3><button class="x" id="dlg-x" type="button" aria-label="Close">×</button></div>
+  <div id="dlg-body"></div>
+</dialog>
+
+<footer>BidBox is an academic prototype using synthetic data. It has no sign-in or payment processing.</footer>
+<button class="totop" id="totop" type="button" aria-label="Back to top">↑</button>
+<div class="toast" id="toast" role="status"></div>
+<script src="app.js"></script>
+<script src="ui.js"></script>
+</body>
+</html>

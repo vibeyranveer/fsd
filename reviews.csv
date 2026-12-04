@@ -1,0 +1,91 @@
+review_id,customer_id,provider_id,rating,review_text
+1,19,59,4.0,Excellent service
+2,66,66,3.0,On time delivery
+3,25,45,5.0,Value for money
+4,47,10,4.0,Could improve communication
+5,26,80,4.0,Good work
+6,22,95,3.0,On time delivery
+7,14,89,4.0,On time delivery
+8,75,75,5.0,Could improve communication
+9,76,41,3.0,On time delivery
+10,10,88,2.0,Could improve communication
+11,29,49,5.0,Could improve communication
+12,46,14,5.0,On time delivery
+13,31,86,,Excellent service
+14,58,33,3.0,On time delivery
+15,21,94,5.0,Excellent service
+16,5,37,5.0,On time delivery
+17,27,87,4.0,Value for money
+18,48,54,4.0,On time delivery
+19,15,47,3.0,Good work
+20,66,30,1.0,Good work
+21,1,84,5.0,Value for money
+22,6,7,2.0,Value for money
+23,41,47,1.0,On time delivery
+24,41,37,5.0,Excellent service
+25,24,55,5.0,Could improve communication
+26,21,26,5.0,Good work
+27,6,67,4.0,Could improve communication
+28,54,39,4.0,
+29,31,19,4.0,Value for money
+30,10,20,4.0,Value for money
+31,32,70,4.0,Good work
+32,75,27,4.0,On time delivery
+33,21,31,4.0,Could improve communication
+34,72,63,5.0,Good work
+35,21,33,5.0,Could improve communication
+36,15,39,2.0,Good work
+37,21,25,4.0,Good work
+38,26,35,3.0,Good work
+39,10,70,4.0,On time delivery
+40,48,54,3.0,Excellent service
+41,27,100,3.0,Good work
+42,58,78,5.0,Value for money
+43,40,2,4.0,On time delivery
+44,36,38,5.0,Good work
+45,38,29,1.0,On time delivery
+46,13,59,2.0,Excellent service
+47,58,27,4.0,Good work
+48,9,97,2.0,Good work
+49,58,30,3.0,Value for money
+50,80,53,5.0,Could improve communication
+51,62,13,3.0,On time delivery
+52,37,91,3.0,Excellent service
+53,26,92,4.0,Value for money
+54,70,80,4.0,On time delivery
+55,21,36,4.0,Could improve communication
+56,39,6,4.0,Good work
+57,62,72,5.0,On time delivery
+58,74,43,3.0,Could improve communication
+59,74,100,4.0,Good work
+60,8,70,5.0,Value for money
+61,72,54,5.0,Value for money
+62,10,99,4.0,On time delivery
+63,47,81,4.0,On time delivery
+64,75,46,2.0,Good work
+65,53,2,3.0,Could improve communication
+66,76,10,2.0,Good work
+67,28,45,5.0,On time delivery
+68,26,57,3.0,Could improve communication
+69,27,4,5.0,Excellent service
+70,29,13,2.0,Could improve communication
+71,55,71,5.0,On time delivery
+72,37,76,5.0,Excellent service
+73,59,3,2.0,Excellent service
+74,34,51,1.0,Excellent service
+75,25,9,2.0,Could improve communication
+76,16,73,5.0,Value for money
+77,45,84,3.0,On time delivery
+78,72,87,4.0,Value for money
+79,69,60,4.0,On time delivery
+80,21,63,5.0,On time delivery
+81,39,93,4.0,Could improve communication
+82,57,62,4.0,Could improve communication
+83,49,45,5.0,Excellent service
+84,6,76,3.0,On time delivery
+85,48,60,5.0,Value for money
+86,4,85,2.0,On time delivery
+87,10,53,4.0,Could improve communication
+88,53,87,5.0,Value for money
+89,9,5,5.0,Could improve communication
+90,28,4,5.0,Excellent service
